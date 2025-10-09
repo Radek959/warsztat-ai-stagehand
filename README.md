@@ -38,4 +38,11 @@ npx playwright test
 ## Uwagi
 
 - Testy korzystają z LLM do interakcji z UI przez Stagehand.
-- Nie udostępniaj pliku `.env` publicznie!
+- Nie udostępniaj pliku `.env` publicznie
+
+
+## Potrzebujesz pomocy?
+
+Odezwij się do mnie na LinkedInie lub Insta: 
+- https://www.linkedin.com/in/rwasik/
+- https://www.instagram.com/radwasik/
