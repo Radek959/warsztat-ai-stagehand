@@ -6,16 +6,36 @@ Ten projekt zawiera przykładowe testy automatyczne dla strony [DemoQA](https://
 
 - Node.js (>=18)
 - Konto OpenAI (do klucza API)
-- Klucz API w pliku `.env`:
-  ```
-  OPENAI_API_KEY="your_openai_api_key_here"
-  ```
+- Klucz API w pliku `.env` (patrz [Konfiguracja klucza](#konfiguracja-klucza))
 
 ## Instalacja
 
 ```bash
 npm install
+npx playwright install chromium
 ```
+
+## Konfiguracja klucza
+
+Skopiuj plik przykładowy:
+
+```bash
+cp .env.example .env
+```
+
+W PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+W pliku `.env` zamień `your_openai_api_key_here` na swój klucz:
+
+```
+OPENAI_API_KEY="your_openai_api_key_here"
+```
+
+Plik `.env` jest w `.gitignore`, więc nie trafi do repozytorium.
 
 ## Uruchamianie testów
 
@@ -26,7 +46,8 @@ npx playwright test
 ## Struktura projektu
 
 - `tests/example.spec.ts` – przykładowe testy DemoQA
-- `.env` – klucz API (nie wrzucaj do repozytorium!)
+- `.env.example` – wzór pliku z kluczem
+- `.env` – Twój klucz API, tworzysz go lokalnie (nie wrzucaj do repozytorium!)
 - `.gitignore` – ignorowane pliki
 
 ## Opis testów
@@ -46,3 +67,7 @@ npx playwright test
 Odezwij się do mnie na LinkedInie lub Insta: 
 - https://www.linkedin.com/in/rwasik/
 - https://www.instagram.com/radwasik/
+
+## Licencja
+
+Projekt jest dostępny na [licencji MIT](./LICENSE).
